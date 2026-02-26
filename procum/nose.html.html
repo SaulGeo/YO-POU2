@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Onlyfans</title>
+
+<!-- Google Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#fff;
+}
+
+/* ================= NAVBAR ================= */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:#111;
+    padding:0 40px;
+    height:70px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    align-items:center;
+}
+
+nav a{
+    color:#df1919;
+    text-decoration:none;
+    margin-right:25px;
+    font-size:13px;
+    text-transform:uppercase;
+    font-weight:bold;
+    letter-spacing:0.5px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff4d4d;
+}
+
+/* ====== ICONOS Y BUSCADOR ====== */
+
+.right-menu{
+    display:flex;
+    align-items:center;
+}
+
+.right-menu i{
+    color:#fff;
+    margin-right:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.right-menu i:hover{
+    color:#ff4d4d;
+}
+
+/* Buscador con color */
+.search-box{
+    background:#ff4d4d;
+    padding:8px 12px;
+    border-radius:20px;
+    display:flex;
+    align-items:center;
+}
+
+.search-box input{
+    border:none;
+    outline:none;
+    background:transparent;
+    color:#fff;
+    width:120px;
+}
+
+.search-box input::placeholder{
+    color:#ffe6e6;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    height:100vh;
+    background:url(img/fondo.jpg)
+    no-repeat center center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    color:#2998ff;
+}
+
+.hero h1{
+    font-size:67px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:25px;
+}
+
+.btn{
+    background:#ff4d4d;
+    padding:12px 25px;
+    border-radius:6px;
+    text-decoration:none;
+    color:#fff;
+    font-weight:bold;
+    transition:.3s;
+    margin-top: 10px; border-radius: 4px;
+}
+
+.btn:hover{
+    background:#e60000;
+}
+
+    .texto {
+        max-width: 500px;
+        line-height: 1.6;
+        font-size: 16px;
+    }
+    .texto p {
+        margin-bottom: 20px;
+    }
+        .container {
+        width: 100%;
+        margin: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 60px;
+        padding-bottom: 80px;
+    }
+
+    .imagen img {
+        width: 350px;
+        border-radius: 5px;
+    }
+    
+/* ================= SECCIONES ================= */
+
+section{
+    padding:120px 40px;
+    min-height:100vh;
+}
+
+section h2{
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+#sobre mi{background:#f5f5f5;}
+#casa{background:#ececec;}
+#chical{background:#e2e2e2;}
+#hortalizas{background:#d8d8d8;}
+#reporteras{background:#cecece;}
+#poesia{background:#c4c4c4;}
+#eventos{background:#bababa;}
+
+/* espacio por navbar fija */
+.spacer{
+    height:70px;
+}
+
+    .eventos-footer{
+    background:#2f4a73;
+    color:#fff;
+    padding:60px 40px;
+}
+
+.footer-container{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.footer-col{
+    flex:1;
+    min-width:250px;
+    margin:20px;
+}
+
+.footer-col h3{
+    margin-bottom:20px;
+    font-size:18px;
+}
+
+.social-icons i{
+    margin-right:15px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.social-icons i:hover{
+    color:#4da3ff;
+}
+
+.footer-col p{
+    margin-bottom:10px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+        .contacto {
+            background: #cfcfcf;
+            padding: 50px;
+        }
+
+        .contacto h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .contacto-contenido {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .columna {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .redes a {
+            color: #fff;
+            font-size: 20px;
+            margin-right: 15px;
+            text-decoration: none;
+        }
+
+        .redes a:hover {
+            color: #333;
+        }
+
+        .info p {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #fff;
+            margin: 10px 0;
+        }
+
+        .suscripcion input {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+
+        .suscripcion button {
+            width: 100%;
+            padding: 12px;
+            background: #2f6ee4;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .suscripcion button:hover {
+            background: #1f55b5;
+        }
+        .whatsapp {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+    }
+
+    .whatsapp img {
+        width: 60px;
+        height: 60px;
+    }
+
+    @media (max-width: 900px) {
+        .container {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .imagen img {
+            width: 250px;
+        }
+    }
+    
+     body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #1a1a1a;
+        color: #fff;
+    }
+
+    .servicios {
+        padding: 60px;
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+    }
+
+    .card {
+        position: relative;
+        padding: 30px;
+        border-radius: 20px;
+        min-height: 220px;
+        overflow: hidden;
+    }
+
+    .card h3 {
+        margin-top: 0;
+        font-size: 22px;
+    }
+
+    .card p {
+        font-size: 15px;
+        line-height: 1.5;
+        max-width: 90%;
+    }
+
+    /* Colores */
+    .morado {
+        background: #6a66f0;
+    }
+
+    .azul {
+        background: #c3dd42;
+    }
+
+    /* Círculo con imagen y link */
+    .icono-link {
+        position: absolute;
+        bottom: 20px;
+        right: 20px;
+        width: 60px;
+        height: 60px;
+        background: #000;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .icono-link img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .icono-link:hover {
+        transform: scale(1.1);
+        background: #8b75f3;
+    }
+
+    @media (max-width: 600px) {
+        .servicios {
+            padding: 30px;
+        }
+    }
+     body {
+        margin: 0;
+        background: #f3ecec;
+        font-family: Arial, sans-serif;
+    }
+
+    .carousel {
+        position: relative;
+        max-width: 1100px;
+        height: 420px;
+        margin: 40px auto;
+        overflow: hidden;
+        background: #111;
+        border-radius: 10px;
+    }
+
+    .slides {
+        display: flex;
+        width: 400%;
+        height: 100%;
+        transition: transform 0.6s ease;
+    }
+
+    .slide {
+        width: 100%;
+        height: 100%;
+        flex-shrink: 0;
+    }
+
+    .slide img {
+        width: 27%;
+        height: 100%;
+        object-fit: cover;
+    object-position: center;
+    }
+
+    /* Flechas */
+    .arrow {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 40px;
+        color: #34dd3d;
+        cursor: pointer;
+        padding: 10px;
+        user-select: none;
+        background: rgba(0,0,0,0.4);
+        border-radius: 50%;
+    }
+
+    .arrow.left { left: 15px; }
+    .arrow.right { right: 15px; }
+
+    /* Indicadores */
+    .dots {
+        position: absolute;
+        bottom: 15px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .dot {
+        display: inline-block;
+        width: 25px;
+        height: 4px;
+        background: #42ecef;
+        margin: 0 5px;
+        cursor: pointer;
+    }
+
+    .dot.active {
+        background: #5d66ee;
+    }
+
+    @media (max-width: 768px) {
+        .carousel {
+            height: 260px;
+        }
+    }
+
+    .seccion {
+        max-width: 1200px;
+        margin: auto;
+        padding: 60px 20px;
+    }
+
+    .titulo {
+        text-align: center;
+        font-size: 36px;
+        margin-bottom: 50px;
+    }
+
+    .contenido {
+        display: flex;
+        gap: 40px;
+        align-items: flex-start;
+    }
+
+    .imagen {
+        flex: 1;
+    }
+
+    .imagen img {
+        width: 100%;
+        border-radius: 10px;
+        object-fit: cover;
+    }
+
+    .texto {
+        flex: 2;
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    @media (max-width: 900px) {
+        .contenido {
+            flex-direction: column;
+        }
+
+        .titulo {
+            font-size: 28px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">SaulMilf</div>
+    <nav>
+        <a href="#inicio">Yo uwu</a>
+        <a href="#casa">onlyfans</a>
+        <a href="#chical">Videos uwu</a>
+        <a href="#hortalizas">¿porque chambear conmigo?</a>
+        <a href="blog.html">Canal de youtube</a>
+        <a href="#poesia">CUMTACTO</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>El de las Quesadillas</h1>
+    <p>Cazador Therian</p>
+    <a href="#inicio" class="btn">Venirme</a>
+</section>
+
+<div class="spacer"></div>
+
+<section id="inicio">
+    <h2 class="titulo">Sobre mua</h2>
+    <div class="container">
+
+    <div class="imagen">
+        <img src="img/steve%20negro.webp" alt="Jonathan">
+    </div>
+
+    <div class="texto">
+        <p>Hola soy yo el wey que escribe esto un saludo a los de las carnitas y de las quesadillas 
+    que estan debajo del puente me gusta como sa y a ti que te gustna mmm overwach ya le partio su madre a Mervel rivals
+    Hellbladez es chido el comic como que te da esa insertidumbre sobre el problema que tiene que llevar Constantine
+    lleva el limite del misterio.</p>
+
+        <p>sobre y como por que algunas entidades se contactarom con John constatine y no con otro heroe
+    de magia sabemos que John no es bueno en su trabajo en sentido en trabajomlimpio asi que mi supociuon es que uno de 
+    los demonios superiores esta haciendo de las sullas y quiere llegar a anuar el contacto de John y su disque inmortalidad
+    mmmm me gusta juegar juegos como los shooter o los hero shooter mmm o los tipo Soul o con miundo libre y con horas dr farmeo 
+    soy platino en marvel pero estas temporadas no le he dado nada</p>
+
+        <a href="#" class="btn">Ver pornito rico</a>
+    </div>
+
+</div>
+</section>
+
+<section id="casa">
+    <h2 class="titulo">Onlyfans ahhh</h2>
+    <div class="grid">
+
+        <div class="card morado">
+            <h3>Diseño Pornito</h3>
+            <p>Fanatico de ver pornito del bueno con todo en uno padrino</p>
+            <a class="icono-link">
+                <img src="img/1.webp" alt="Diseño Web">
+            </a>
+        </div>
+
+        <div class="card azul">
+            <h3>We depsitame dinero tengo hambre</h3>
+            <p>Ya tengo hambre llevo 3 dias haciendo esta madre viva el america</p>
+            <a class="icono-link">
+                <img src="img/2.png" alt="Responsive">
+            </a>
+        </div>
+
+        <div class="card morado">
+            <h3>CEO DEL ZEXO</h3>
+            <p>Optimización para el zexo cybernetico aca bien maldroso </p>
+            <a class="icono-link">
+                <img src="img/3.png" alt="SEO">
+            </a>
+        </div>
+
+        <div class="card azul">
+            <h3>Fanatico de lo censua</h3>
+            <p>Esto es creeper vs zombie tu no te sabes  te estado vigilando desde las sombras</p>
+            <a class="icono-link">
+                <img src="img/4.png" alt="CMS">
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="chical">
+    <h2 class="titulo">Mis chambas</h2>
+<div class="carrousel">
+    <div class="grande">
+        <img src="img/el%20de%20las%20recargas.jpeg" alt="1">
+        <img src="img/el%20de%20las%20recargas.jpeg" alt="2">
+        <img src="img/el%20de%20las%20recargas.jpeg" alt="3">
+        <img src="img/3.png" alt="4">
+
+    </div>
+    <ul class=""></ul>
+    </div>
+    </section>
+
+<section id="hortalizas">
+     <h1 class="titulo">¿Chambear con conmigo?</h1>
+
+    <div class="contenido">
+
+        <div class="imagen">
+            <img src="img/el%20de%20las%20recargas.jpeg" alt="Trabajando">
+        </div>
+
+        <div class="texto">
+            <p>
+            Pues soy alguien que le gusta ver pornito aca bien rico y no quiere hacer nadota y ganar dinero facil estafando gente con criptomonedas y cuentas robadas a no eso no debo escribir
+            </p>
+
+            <p>
+            Mi mayor fuerte es la adaptacion en trabajo en equipoi y la experencia en trbajos continuos y con intecidad ya que e llegado a trabajar en Oxxo y de Cineputito con la experecia que tengo
+            </p>
+
+            <p>
+                Soy alguien cretivo en el ambito de trabajo en que aspecto si me deja libertad o un poco de una idea yo puedo a llegar a complemetar y asi llegar un punto que llegue a rozar lo serio a lo mas menos serio pero con el propocito de de captar las nuevas audencias Tiktokeras lovers 
+            </p>
+
+            <p>
+                En el ambito de trabajo en el equipo soy alguien que puede llegara liderar o seguir ordenes y complementar con mas ideas y seguir un grupo mas sano y no dejasse llevar poe la toxicidad
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="poesia">
+    <h2>Cumtacto</h2>
+<div class="contacto-contenido">
+        <!-- Redes sociales -->
+        <div class="columna">
+            <p><strong>CUSINGAME</strong></p>
+            <div class="redes">
+                <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://twitter.com" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://tumblr.com" target="_blank"><i class="fab fa-tumblr"></i></a>
+                <a href="https://secure.computrabajo.com" target="_blank"><i class="fab fa-vk"></i></a>
+            </div>
+        </div>
+        <!-- Información de contacto -->
+        <div class="columna info">
+            <p><strong>Cumtacto</strong></p>
+            <p><i class="fas fa-paper-plane"></i>esotilingasvergas@gmail.com</p>
+            <p><i class="fas fa-location-dot"></i>Xboscero de corazon</p>
+        </div>
+        <div class="columna suscripcion">
+            <p><strong>ve a mi only fans para ver mas</strong></p>
+            <form action="mailto:TU_CORREO@gmail.com" method="post" enctype="text/plain">
+                <input type="email" name="email" placeholder="Tu correo electrónico" required>
+                <button type="submit">Seguir</button>
+            </form>
+        </div>
+    </div>
+<a href=https://web.whatsapp.com/ class="whatsapp" target="_blank">
+    <img src="img/only.png" alt="WhatsApp">
+</a>
+</section>
+
+</body>
+</html>
